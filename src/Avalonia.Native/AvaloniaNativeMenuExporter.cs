@@ -215,7 +215,7 @@ namespace Avalonia.Native
         }
 
         private static string GetHideItemHeader(string? applicationName) =>
-            "Hide " + (applicationName ?? "Application");
+            "Hide " + (string.IsNullOrWhiteSpace(applicationName) ? "Application" : applicationName);
 
         private void DoLayoutReset() => DoLayoutReset(false);
 
